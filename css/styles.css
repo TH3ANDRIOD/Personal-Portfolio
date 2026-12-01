@@ -477,3 +477,69 @@ a:focus-visible {
         letter-spacing: -1px;
     }
 }
+
+/* Mobile case study screenshot */
+
+.mobile-preview {
+    max-width: 400px;
+    margin: 32px auto;
+}
+
+.mobile-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mobile-preview figcaption {
+    text-align: center;
+}
+
+/* Clickable case study images */
+
+.case-image img {
+    cursor: zoom-in;
+    transition: box-shadow 0.2s ease;
+}
+
+.case-image img:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Expanded image preview */
+
+.image-lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    cursor: zoom-out;
+}
+
+.image-lightbox img {
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.image-lightbox-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.image-hint {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #666;
+}

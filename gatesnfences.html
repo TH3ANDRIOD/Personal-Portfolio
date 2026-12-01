@@ -90,7 +90,17 @@
                 on both desktop and mobile devices.
             </p>
 
-            <!-- Add original website screenshots here -->
+            <figure class="case-image">
+            <img src="assets/images/original-homepage.png"
+            alt="Original GatesNFences homepage with crowded navigation and product information"
+            loading="lazy">
+
+        <figcaption>
+            Original website: Crowded navigation, large amounts
+            of text, and inconsistent styling made it difficult
+            for users to quickly find products and information.
+        </figcaption>
+    </figure>
 
         </section>
 
@@ -121,7 +131,17 @@
                 using HTML, CSS, and JavaScript.
             </p>
 
-            <!-- Add wireframe and Figma screenshots here -->
+            <figure class="case-image">
+        <img src="assets/images/figma-prototype.png"
+         alt="Initial Figma prototype of the redesigned GatesNFences homepage"
+         loading="lazy">
+
+        <figcaption>
+            Initial Figma prototype: A simplified navigation
+            menu, larger search bar, and organized product
+            layout helped establish the direction of our redesign.
+        </figcaption>
+    </figure>
 
             <a class="project-link"
                href="https://www.figma.com/proto/Be2iCsanD4rwdlFdokWB69/Wireframe-Demos?node-id=0-1"
@@ -145,179 +165,408 @@
                 form, and product galleries.
             </p>
 
-            <article class="feature">
-
-                <h3>Live Search Functionality</h3>
-
-                <p>
-                    I developed a search feature that displays
-                    suggestions as the user types. This helps
-                    customers find products without having to
-                    manually navigate through multiple pages.
-                </p>
-
-                <p>
-                    I also added a search results page and a
-                    message for searches that do not return
-                    any results. This gives users clear feedback
-                    instead of leaving them unsure about what
-                    happened.
-                </p>
-
-                <!-- Add search screenshots here -->
-
-            </article>
+            <p class="image-hint">
+                Click any screenshot to view it at a larger size.
+            </p>
 
             <article class="feature">
 
-                <h3>Contact Form Validation</h3>
+        <h3>Live Search Functionality</h3>
 
-                <p>
-                    I added real-time validation to the contact
-                    form so users receive feedback while entering
-                    their information rather than only after
-                    submitting the form.
-                </p>
+        <p>
+            The earlier version of the search bar displayed the
+            same list of product categories regardless of what
+            the user typed. This made the search feature less
+            useful because the results did not respond to the
+            user's input.
+        </p>
 
-                <p>
-                    I also added specific error messages and a
-                    confirmation message after a successful
-                    submission. These changes help users
-                    understand what needs to be corrected
-                    and whether their submission was completed.
-                </p>
+        <p>
+            I used JavaScript to implement dynamic search
+            suggestions that update as the user types. I also
+            added short descriptions to help users identify
+            which category best matches what they are looking for.
+        </p>
 
-                <!-- Add contact form screenshots here -->
+        <div class="image-comparison">
 
-            </article>
+        <figure class="case-image">
+            <img src="assets/images/search-before.png"
+                 alt="Original search displaying all product categories"
+                 loading="lazy">
 
-            <article class="feature">
+            <figcaption>
+                Before: The search bar displays all product
+                categories regardless of the search term.
+            </figcaption>
+        </figure>
 
-                <h3>Product Gallery Improvements</h3>
+        <figure class="case-image">
+            <img src="assets/images/search-after.png"
+                 alt="Updated search displaying relevant suggestions"
+                 loading="lazy">
 
-                <p>
-                    The product images originally had different
-                    sizes, backgrounds, and amounts of spacing.
-                    This made the product galleries look
-                    inconsistent.
-                </p>
+            <figcaption>
+                After: Search suggestions update based on
+                user input and include category descriptions.
+            </figcaption>
+        </figure>
 
-                <p>
-                    I updated the gallery layout to give products
-                    consistent framing and spacing. I also
-                    improved selected product images by removing
-                    distracting backgrounds.
-                </p>
+    </div>
 
-                <p>
-                    These changes created a cleaner layout and
-                    made it easier for customers to compare
-                    different products.
-                </p>
+    <h3>Handling Unsuccessful Searches</h3>
 
-                <!-- Add before and after screenshots here -->
+    <p>
+        Another issue was that the original search continued
+        to display product categories even when the user
+        entered an unrelated search term.
+    </p>
 
-            </article>
+    <p>
+        I added a no-results message to provide clear feedback
+        when a search does not match any available categories.
+        This helps users understand why their search was
+        unsuccessful instead of displaying unrelated results.
+    </p>
+
+    <div class="image-comparison">
+
+        <figure class="case-image">
+            <img src="assets/images/search-invalid-before.png"
+                 alt="Original search displaying unrelated categories"
+                 loading="lazy">
+
+            <figcaption>
+                Before: An invalid search still displays
+                every product category.
+            </figcaption>
+        </figure>
+
+        <figure class="case-image">
+            <img src="assets/images/search-invalid-after.png"
+                 alt="Updated search displaying a no-results message"
+                 loading="lazy">
+
+            <figcaption>
+                After: The user receives a clear message
+                when no matching results are found.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <p>
+        These changes made the search feature more useful
+        by providing relevant suggestions and immediate
+        feedback. I also integrated the updated search
+        functionality across multiple pages to maintain
+        a consistent experience throughout the website.
+    </p>
+    </article>
+
+    <article class="feature">
+
+    <h3>Contact Form Validation</h3>
+
+    <p>
+        The earlier contact form had validation, but some
+        of its restrictions made it difficult for users to
+        enter valid information. For example, the name
+        field did not allow spaces or hyphens, which could
+        prevent customers from entering their full names.
+    </p>
+
+    <p>
+        I updated the name validation to allow spaces,
+        hyphens, and apostrophes while continuing to
+        reject numbers. I also improved the error message
+        so users could understand which characters
+        were allowed.
+    </p>
+
+    <div class="image-comparison">
+
+        <figure class="case-image">
+            <img src="assets/images/contact-before.png"
+                 alt="Earlier contact form with restrictive name validation"
+                 loading="lazy">
+
+            <figcaption>
+                Before: Name validation restricted spaces
+                and hyphens, which could prevent users
+                from entering valid names.
+            </figcaption>
+        </figure>
+
+        <figure class="case-image">
+            <img src="assets/images/contact-after.png"
+                 alt="Updated contact form with improved name validation"
+                 loading="lazy">
+
+            <figcaption>
+                After: Updated validation allows common
+                name characters and provides clearer
+                instructions.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <h3>Improving Error Messages</h3>
+
+    <p>
+        The earlier contact form also used the same
+        generic error message for every empty required
+        field. I improved these messages to identify
+        exactly which information was missing.
+    </p>
+
+    <div class="image-comparison">
+
+        <figure class="case-image">
+            <img src="assets/images/contact-empty-before.png"
+                 alt="Contact form displaying generic required field errors"
+                 loading="lazy">
+
+            <figcaption>
+                Before: Empty required fields display
+                the same generic error message.
+            </figcaption>
+        </figure>
+
+        <figure class="case-image">
+            <img src="assets/images/contact-empty-after.png"
+                 alt="Contact form displaying specific required field errors"
+                 loading="lazy">
+
+            <figcaption>
+                After: Each required field displays
+                a specific error message identifying
+                the missing information.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <p>
+        These changes were intended to make the contact
+        form easier to complete and reduce confusion
+        when users entered incorrect or incomplete
+        information.
+    </p>
+
+</article>
+
+            
+    <article class="feature">
+
+        <h3>Product Gallery Improvements</h3>
+
+    <p>
+        The earlier product galleries had images with different
+        sizes and uneven spacing. Products were not clearly
+        separated, which made the pages look unorganized and
+        made it harder to compare products.
+    </p>
+
+    <p>
+         I improved the gallery layout by creating consistent
+        product frames, adjusting image sizes, and improving
+        the spacing between products. My goal was to give each
+        product its own space while making better use of the page.
+    </p>
+
+    <div class="image-comparison">
+
+        <figure class="case-image">
+            <img src="assets/images/gallery-before.png"
+                 alt="Earlier gates page with uneven product image sizes"
+                 loading="lazy">
+
+            <figcaption>
+                Before: Inconsistent image sizes, uneven spacing,
+                and limited product organization.
+            </figcaption>
+        </figure>
+
+        <figure class="case-image">
+            <img src="assets/images/gallery-after.png"
+                 alt="Updated gates page with consistent product cards"
+                 loading="lazy">
+
+            <figcaption>
+                After: Consistent product framing, improved
+                spacing, and individual product names.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <p>
+        The updated gallery creates a cleaner and more
+        consistent layout. These improvements were intended
+        to make it easier for customers to browse and compare
+        products without being distracted by inconsistent
+        image sizes or placement.
+    </p>
+
+</article>
 
         </section>
 
         <!-- Testing -->
         <section class="case-section" id="testing">
+    <p class="eyebrow">04 / Testing and Iteration</p>
+    <h2>Testing and Iteration</h2>
 
-            <p class="eyebrow">04 / Testing and Iteration</p>
-            <h2>Improving the User Experience</h2>
+    <p>
+        Throughout development, I tested the features I worked
+        on by interacting with the website and comparing
+        earlier versions to updated versions. This helped me
+        identify problems with functionality, user feedback,
+        and the overall layout.
+    </p>
 
-            <p>
-                Throughout development, I made adjustments to
-                the website as issues were identified. My focus
-                was on making the website easier to navigate
-                and providing clearer feedback to users.
-            </p>
+    <h3>Search Functionality</h3>
 
-            <article class="feature">
+    <p>
+        I tested the search bar using relevant and unrelated
+        search terms. The earlier version displayed the same
+        categories regardless of what was entered. After
+        implementing dynamic search, the suggestions displayed
+        relevant categories and provided a no-results message
+        when nothing matched.
+    </p>
 
-                <h3>Search Improvements</h3>
+    <h3>Contact Form</h3>
 
-                <p>
-                    The search feature was expanded to handle
-                    searches that did not match any products.
-                    A dedicated results page was added so users
-                    would receive feedback when pressing Enter,
-                    even if their search returned no results.
-                </p>
+    <p>
+        I tested the contact form by entering invalid names,
+        incomplete email addresses, and leaving required
+        fields empty. These tests helped demonstrate the
+        improvements to name validation and error messages.
+        The updated form provided clearer instructions about
+        what information needed to be corrected.
+    </p>
 
-            </article>
+    <h3>Product Gallery</h3>
 
-            <article class="feature">
+    <p>
+        I compared the earlier product galleries to the
+        updated layouts to evaluate image sizing, spacing,
+        and consistency. The updated galleries provided
+        evenly sized product frames and clearer product
+        labels, making the pages more organized and easier
+        to scan.
+    </p>
 
-                <h3>Form Improvements</h3>
+    <h3>Testing Outcomes</h3>
 
-                <p>
-                    The contact form validation was adjusted to
-                    provide more specific error messages. Name
-                    validation was also improved to allow valid
-                    characters such as apostrophes and hyphens.
-                </p>
-
-                <p>
-                    The submission process was updated to
-                    display a confirmation message and allow
-                    users to send another message.
-                </p>
-
-            </article>
-
-            <article class="feature">
-
-                <h3>Visual Improvements</h3>
-
-                <p>
-                    Product gallery layouts were adjusted to
-                    improve image sizing and spacing. Changes
-                    were made to the image framing and backgrounds
-                    to create a more consistent appearance across
-                    product categories.
-                </p>
-
-            </article>
-
-            <!-- Add final testing results here -->
+    <p>
+        Testing helped me understand that improving a website
+        involves more than changing its appearance. Search
+        results need to be relevant, error messages need to
+        be helpful, and product layouts need to be consistent.
+        These improvements helped address the usability
+        problems identified during development.
+    </p>
 
         </section>
 
         <!-- Final Product -->
-        <section class="case-section" id="outcome">
+<section class="case-section" id="outcome">
 
-            <p class="eyebrow">05 / Final Product</p>
-            <h2>The Redesigned Website</h2>
+    <p class="eyebrow">05 / Final Product</p>
+    <h2>The Redesigned Website</h2>
 
-            <p>
-                The redesigned GatesNFences website provides
-                a more organized experience for customers.
-                The updated layout, search functionality,
-                contact form, and product galleries help
-                users navigate the website and find information
-                more easily.
-            </p>
+    <p>
+        The final version of GatesNFences provides a cleaner
+        and more organized experience compared to the original
+        website. Our team simplified the navigation, improved
+        product presentation, and created a consistent design
+        across the website.
+    </p>
 
-            <!-- Add final desktop and mobile screenshots here -->
+    <p>
+        My contributions to the search functionality, contact
+        form, and product galleries helped address several
+        of the usability issues identified throughout the
+        redesign process.
+    </p>
 
-            <h3>What I Learned</h3>
+    <h3>Final Desktop Homepage</h3>
 
-            <p>
-                This project helped me gain experience turning
-                a design prototype into a functional website.
-                I learned how important it is to consider
-                usability throughout development and how small
-                design changes can improve the overall experience.
-            </p>
+    <figure class="case-image">
+        <img src="assets/images/final-desktop.png"
+             alt="Completed GatesNFences desktop homepage"
+             loading="lazy">
 
-            <p>
-                I also gained experience working with a team,
-                managing changes through GitHub, and improving
-                features through multiple stages of development.
-            </p>
+        <figcaption>
+            Final homepage: Simplified navigation, a consistent
+            color scheme, a clear call to action, and organized
+            featured product cards.
+        </figcaption>
+    </figure>
 
+    <h3>Final Product Gallery</h3>
+
+    <figure class="case-image">
+        <img src="assets/images/final-gates.png"
+             alt="Completed gates page with consistent product cards"
+             loading="lazy">
+
+        <figcaption>
+            Final gates page: Consistent product framing,
+            clear product names, and improved spacing create
+            a more organized browsing experience.
+        </figcaption>
+    </figure>
+
+    <h3>Mobile Experience</h3>
+
+    <p>
+        The website was also designed to adapt to smaller
+        screens. On mobile devices, the navigation collapses
+        into a menu, the search bar adjusts to the screen
+        width, and product cards stack vertically instead
+        of appearing side by side.
+    </p>
+
+    <figure class="case-image mobile-preview">
+        <img src="assets/images/final-mobile.png"
+             alt="Completed GatesNFences homepage on a mobile device"
+             loading="lazy">
+
+        <figcaption>
+            Mobile homepage: Responsive navigation and
+            vertically stacked product cards allow users
+            to browse on smaller screens.
+        </figcaption>
+    </figure>
+
+    <h3>What I Learned</h3>
+
+    <p>
+        This project helped me gain experience turning a
+        Figma prototype into a functional website. I learned
+        that improving a website involves more than changing
+        its appearance. Features also need to be useful,
+        consistent, and easy to understand.
+    </p>
+
+    <p>
+        I also gained experience working with a team,
+        managing changes through GitHub, testing functionality,
+        and improving features through multiple stages of
+        development.
+    </p>
+
+    <a class="project-link"
+       href="https://github.com/ss57-gg/IntDesignTeam7"
+       target="_blank"
+       rel="noopener noreferrer">
+        View Project Repository &rarr;
+    </a>
         </section>
 
         <div class="case-bottom">
